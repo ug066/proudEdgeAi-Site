@@ -11,44 +11,41 @@ const points = [
 export default function SecurityTrust() {
   return (
     <section className="bg-white">
-      <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
-        <h2 className="max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-          Security &amp; Trust
-        </h2>
-
-        <div className="mt-10 grid items-center gap-16 lg:grid-cols-2">
-          <div className="order-last lg:order-first">
-            <div className="relative mx-auto flex h-72 w-72 items-center justify-center lg:h-80 lg:w-80">
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 rounded-full border border-brand/10"
-              />
-              <div
-                aria-hidden="true"
-                className="absolute inset-10 rounded-full border border-brand/15"
-              />
-              <div
-                aria-hidden="true"
-                className="absolute inset-20 rounded-full border border-brand-2/20"
-              />
-              <ShieldCheckIcon className="relative h-20 w-20 text-brand" />
-            </div>
-            <p className="mt-6 text-center text-sm font-bold text-ink">Read Only. Always.</p>
+      <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div className="order-last lg:order-first">
+          <div className="relative mx-auto flex h-72 w-72 items-center justify-center lg:h-80 lg:w-80">
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 rounded-full border border-brand/10"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-10 rounded-full border border-brand/15"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-20 rounded-full border border-brand-2/20"
+            />
+            <ShieldCheckIcon className="relative h-20 w-20 text-brand" />
           </div>
-          <div>
-            <p className="max-w-lg text-base leading-relaxed text-muted">
-              Your money stays in your own exchange account. The bot only gets a read only API
-              key, so it can trade for you but it can never withdraw your funds.
-            </p>
-            <ul className="mt-8 divide-y divide-line">
-              {points.map((point) => (
-                <li key={point} className="flex items-start gap-3 py-4">
-                  <CheckIcon className="mt-0.5 h-5 w-5 shrink-0 text-brand-2" />
-                  <span className="text-sm font-medium text-ink">{point}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <p className="mt-6 text-center text-sm font-bold text-ink">Read Only. Always.</p>
+        </div>
+        <div>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+            Security &amp; Trust
+          </h2>
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-muted">
+            Your money stays in your own exchange account. The bot only gets a read only API
+            key, so it can trade for you but it can never withdraw your funds.
+          </p>
+          <ul className="mt-8 divide-y divide-line">
+            {points.map((point) => (
+              <li key={point} className="flex items-start gap-3 py-4">
+                <CheckIcon className="mt-0.5 h-5 w-5 shrink-0 text-brand-2" />
+                <span className="text-sm font-medium text-ink">{point}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
