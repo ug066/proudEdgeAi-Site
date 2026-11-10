@@ -227,6 +227,7 @@ export default function PhoneInput() {
           className="min-w-0 flex-1 bg-transparent px-4 py-3 text-[15px] text-ink outline-none"
         />
         <input
+          id="phone"
           type="hidden"
           name="phone"
           value={number ? `${selected.dial}${number}` : ""}
