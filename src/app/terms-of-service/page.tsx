@@ -1,0 +1,80 @@
+import type { Metadata } from "next";
+import PageHeader from "@/components/PageHeader";
+import LegalSections from "@/components/LegalSections";
+
+export const metadata: Metadata = {
+  title: "Terms Of Service",
+  description:
+    "Read the Proud Edge AI terms of service. Understand your rights, your responsibilities, and how our AI trading bot service works.",
+};
+
+const sections = [
+  {
+    title: "Acceptance Of Terms",
+    body: [
+      "By using the Proud Edge AI website and services, you agree to these terms. If you do not agree, please do not use the service.",
+    ],
+  },
+  {
+    title: "About The Service",
+    body: [
+      "Proud Edge AI provides an AI trading bot, market analysis tools, trading signals, a paper trading simulator, and related features.",
+      "Some features may change or improve over time.",
+    ],
+  },
+  {
+    title: "Not Financial Advice",
+    body: [
+      "Nothing on this website is financial advice. Our tools, signals, and reports are for informational and educational purposes only.",
+      "Always do your own research before making a trading decision.",
+    ],
+  },
+  {
+    title: "Your Responsibilities",
+    body: [
+      "You are responsible for the decisions you make with your account. Keep your login details private and follow your local laws.",
+      "Trade only with money you can afford to lose.",
+    ],
+  },
+  {
+    title: "Exchange Connections",
+    body: [
+      "We connect to exchanges using read only API keys. This means the bot can trade within your exchange account but can never withdraw your funds.",
+    ],
+  },
+  {
+    title: "No Profit Guarantees",
+    body: [
+      "We do not guarantee profits, returns, or performance. Markets move against every strategy sometimes, and losses are always possible.",
+    ],
+  },
+  {
+    title: "Limitation Of Liability",
+    body: [
+      "To the fullest extent allowed by law, Proud Edge AI is not liable for trading losses, market events, service interruptions, or decisions made based on our content.",
+    ],
+  },
+  {
+    title: "Termination",
+    body: [
+      "You can stop using the service at any time. We may suspend accounts that violate these terms or the law.",
+    ],
+  },
+  {
+    title: "Changes To These Terms",
+    body: ["We may update these terms as the service evolves. The latest version always appears on this page."],
+  },
+];
+
+export default function TermsPage() {
+  return (
+    <>
+      <PageHeader
+        eyebrow="Legal"
+        title="Terms Of Service"
+        sub="The rules that keep Proud Edge AI fair and clear for everyone."
+      />
+      <LegalSections sections={sections} />
+    </>
+  );
+}
