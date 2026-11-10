@@ -3,6 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import SignupForm from "@/components/SignupForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact",
   description:
     "Talk to the Proud Edge AI team. Questions, feedback, or partnership ideas? We reply within 24 hours.",

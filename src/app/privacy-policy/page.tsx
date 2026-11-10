@@ -3,6 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import LegalSections from "@/components/LegalSections";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "Privacy Policy",
   description:
     "Read the Proud Edge AI privacy policy. Learn what data we collect, how we use it, and how we keep your information safe.",

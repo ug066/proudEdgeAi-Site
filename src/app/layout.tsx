@@ -12,6 +12,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://proudedgeai.com/"),
   title: {
     default: "Proud Edge AI | AI Trading Bot",
     template: "%s | Proud Edge AI",

@@ -3,6 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import LegalSections from "@/components/LegalSections";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/risk-disclaimer" },
   title: "Risk Disclaimer",
   description:
     "Read the Proud Edge AI risk disclaimer. Trading cryptocurrencies involves significant risk, and no bot or signal can guarantee profits.",

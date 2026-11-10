@@ -8,6 +8,7 @@ import Earn from "@/components/Earn";
 import { ArrowRightIcon } from "@/components/Icons";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features" },
   title: "Features",
   description:
     "Explore the seven tools inside Proud Edge AI, from AI market analysis and chart reading to paper trading, signals, backtesting, and risk management.",

@@ -3,6 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import LegalSections from "@/components/LegalSections";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms-of-service" },
   title: "Terms Of Service",
   description:
     "Read the Proud Edge AI terms of service. Understand your rights, your responsibilities, and how our AI trading bot service works.",

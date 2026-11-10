@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Hero from "@/components/Hero";
 import WhatIs from "@/components/WhatIs";
@@ -10,6 +11,13 @@ import SecurityTrust from "@/components/SecurityTrust";
 import Reviews from "@/components/Reviews";
 import Faqs from "@/components/Faqs";
 import { ArrowRightIcon } from "@/components/Icons";
+
+export const metadata: Metadata = {
+  title: "Proud Edge AI | AI Trading Bot",
+  description:
+    "Proud Edge AI is an AI trading bot for crypto. Automate your trading with AI market analysis, chart reading, signals, backtesting, risk controls, and a paper trading simulator.",
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (

@@ -5,6 +5,7 @@ import Personas from "@/components/Personas";
 import Community from "@/components/Community";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About",
   description:
     "Learn how Proud Edge AI keeps trading transparent, who it is built for, and how our community helps traders grow together.",
