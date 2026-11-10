@@ -17,6 +17,13 @@ const sections = [
     ],
   },
   {
+    title: "Information We Collect Automatically",
+    body: [
+      "When you visit the site, we may collect basic technical details such as your IP address, browser type, device type, and the pages you view.",
+      "We use your IP address to detect your country so the phone field can show the right dial code for you.",
+    ],
+  },
+  {
     title: "How We Use Your Data",
     body: [
       "We use your details to set up your account, send you service updates, and answer your support questions.",
@@ -38,6 +45,13 @@ const sections = [
     ],
   },
   {
+    title: "Marketing Communications",
+    body: [
+      "We only send emails you expect, such as account updates and service notes.",
+      "You can unsubscribe from marketing emails at any time with one click.",
+    ],
+  },
+  {
     title: "Third Party Services",
     body: [
       "Your signup details are processed through our secure email provider so we can reply to you.",
@@ -52,10 +66,31 @@ const sections = [
     ],
   },
   {
+    title: "How Long We Keep Your Data",
+    body: [
+      "We keep your details for as long as your account is active.",
+      "If you ask us to delete your data, we remove it within 30 days, except where the law requires us to keep records.",
+    ],
+  },
+  {
+    title: "Children's Privacy",
+    body: [
+      "Our services are not intended for anyone under 18. We do not knowingly collect data from children.",
+      "If you believe a child has shared personal data with us, contact us and we will delete it.",
+    ],
+  },
+  {
     title: "Your Rights",
     body: [
       "You can ask us to view, update, or delete your personal data at any time.",
       "Email hello@proudedge.ai and we will respond within 24 hours.",
+    ],
+  },
+  {
+    title: "Policy Updates",
+    body: [
+      "We may update this policy as the service grows.",
+      "When we make meaningful changes, we will update the date at the bottom of this page.",
     ],
   },
   {

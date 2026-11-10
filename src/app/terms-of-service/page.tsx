@@ -16,6 +16,13 @@ const sections = [
     ],
   },
   {
+    title: "Eligibility",
+    body: [
+      "You must be at least 18 years old and legally allowed to use trading services in your country.",
+      "By signing up, you confirm that you meet these requirements.",
+    ],
+  },
+  {
     title: "About The Service",
     body: [
       "Proud Edge AI provides an AI trading bot, market analysis tools, trading signals, a paper trading simulator, and related features.",
@@ -37,6 +44,19 @@ const sections = [
     ],
   },
   {
+    title: "Account Security",
+    body: [
+      "You are responsible for keeping your login details safe.",
+      "Tell us right away if you believe your account has been accessed by someone else.",
+    ],
+  },
+  {
+    title: "Acceptable Use",
+    body: [
+      "You agree not to misuse the service. This includes attempting to breach our systems, disrupting other users, or using the platform for any unlawful activity.",
+    ],
+  },
+  {
     title: "Exchange Connections",
     body: [
       "We connect to exchanges using read only API keys. This means the bot can trade within your exchange account but can never withdraw your funds.",
@@ -46,6 +66,25 @@ const sections = [
     title: "No Profit Guarantees",
     body: [
       "We do not guarantee profits, returns, or performance. Markets move against every strategy sometimes, and losses are always possible.",
+    ],
+  },
+  {
+    title: "Intellectual Property",
+    body: [
+      "All content on this website, including text, graphics, and code, belongs to Proud Edge AI.",
+      "You may not copy or reuse it without written permission.",
+    ],
+  },
+  {
+    title: "Third Party Links",
+    body: [
+      "The site may link to external websites. We do not control those websites and are not responsible for their content or practices.",
+    ],
+  },
+  {
+    title: "Disclaimer Of Warranties",
+    body: [
+      "The service is provided on an as is basis. We work hard to keep it reliable, but we do not promise it will always be available or free of errors.",
     ],
   },
   {
@@ -61,8 +100,21 @@ const sections = [
     ],
   },
   {
+    title: "Governing Law",
+    body: [
+      "These terms are governed by the laws of the jurisdiction where Proud Edge AI operates.",
+      "Any disputes will be handled in that jurisdiction.",
+    ],
+  },
+  {
     title: "Changes To These Terms",
-    body: ["We may update these terms as the service evolves. The latest version always appears on this page."],
+    body: [
+      "We may update these terms as the service evolves. The latest version always appears on this page.",
+    ],
+  },
+  {
+    title: "Contact",
+    body: ["Questions about these terms? Email hello@proudedge.ai and we will respond within 24 hours."],
   },
 ];
 
