@@ -229,7 +229,7 @@ export default function PhoneInput() {
         <input
           type="hidden"
           name="phone"
-          value={number ? `${selected.dial} ${number}` : ""}
+          value={number ? `${selected.dial}${number}` : ""}
         />
       </div>
 

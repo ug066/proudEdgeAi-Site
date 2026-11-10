@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import PhoneInput from "./PhoneInput";
 
@@ -9,12 +9,57 @@ const inputClass =
 
 export default function SignupForm() {
   const [agreed, setAgreed] = useState(true);
+  const [loading, setLoading] = useState(false);
+  const [message, setMessage] = useState<{ text: string; ok: boolean } | null>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (!agreed || loading) return;
+    setLoading(true);
+    setMessage(null);
+
+    const data = new FormData(event.currentTarget);
+    const params = new URLSearchParams();
+    params.append("firstName", String(data.get("firstName") ?? ""));
+    params.append("lastName", String(data.get("lastName") ?? ""));
+    params.append("email", String(data.get("email") ?? ""));
+    params.append("phone", String(data.get("phone") ?? ""));
+    params.append("offerName", "ProudEdgeAI-Site");
+
+    try {
+      const response = await fetch("https://quantryxtech.com/homeMailAction.php", {
+        method: "POST",
+        body: params,
+      });
+      const json = await response.json();
+      const ok = json.status === "success" || json.success === true;
+      setMessage({
+        text: json.message || (ok ? "Your account request was sent." : "Something went wrong."),
+        ok,
+      });
+      if (ok) {
+        formRef.current?.reset();
+        setAgreed(true);
+        const redirect =
+          json.redirect || json.redirect_url || json.apiRedirectUrl || json.data?.redirect;
+        if (redirect) {
+          window.location.href = redirect;
+        }
+      }
+    } catch {
+      setMessage({ text: "Network error. Please try again.", ok: false });
+    } finally {
+      setLoading(false);
+    }
+  }
 
   return (
     <form
+      ref={formRef}
       id="signup"
-      method="POST"
-      action="https://quantryxtech.com/homeMailAction.php"
+      onSubmit={handleSubmit}
+      noValidate
       className="rounded-2xl border border-line bg-white p-7 shadow-[0_4px_14px_rgba(10,22,38,0.08),0_12px_32px_rgba(10,22,38,0.07)] md:p-8"
     >
       <input type="hidden" name="offerName" value="ProudEdgeAI-Site" />
@@ -76,11 +121,20 @@ export default function SignupForm() {
       </div>
       <button
         type="submit"
-        disabled={!agreed}
+        disabled={!agreed || loading}
         className="mt-6 w-full rounded-full bg-gradient-to-r from-brand to-brand-2 py-4 text-base font-semibold text-white hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
       >
         Sign Up Now
       </button>
+      {message && (
+        <p
+          className={`mt-3 text-center text-sm font-semibold ${
+            message.ok ? "text-brand" : "text-[#e5484d]"
+          }`}
+        >
+          {message.text}
+        </p>
+      )}
       <label className="mt-4 flex cursor-pointer items-start gap-2.5 text-xs text-muted">
         <input
           type="checkbox"
