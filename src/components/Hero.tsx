@@ -8,15 +8,11 @@ const trust = [
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-white">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[30rem] bg-gradient-to-b from-soft to-transparent"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-40 -top-40 h-[30rem] w-[30rem] rounded-full bg-brand-soft opacity-70 blur-3xl"
-      />
+    <section className="relative bg-white">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-[30rem] bg-gradient-to-b from-soft to-transparent" />
+        <div className="absolute -right-40 -top-40 h-[30rem] w-[30rem] rounded-full bg-brand-soft opacity-70 blur-3xl" />
+      </div>
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 lg:grid-cols-2 lg:px-8 lg:pb-24 lg:pt-24">
         <div>
           <h1 className="mt-6 max-w-2xl text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl">

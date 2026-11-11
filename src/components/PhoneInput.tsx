@@ -235,7 +235,7 @@ export default function PhoneInput() {
       </div>
 
       {open && (
-        <div className="absolute left-0 top-full z-50 mt-2 w-full overflow-hidden rounded-xl border border-line bg-white shadow-[0_12px_40px_rgba(10,22,38,0.15)]">
+        <div className="absolute left-0 top-full z-[100] mt-2 w-full overflow-hidden rounded-xl border border-line bg-white shadow-[0_12px_40px_rgba(10,22,38,0.15)]">
           <div className="border-b border-line p-2">
             <input
               type="text"
