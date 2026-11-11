@@ -108,16 +108,23 @@ export default function WhatIs() {
             </div>
           </div>
 
-          <div className="absolute -bottom-10 right-0 w-44 rounded-2xl border border-[#232b36] bg-[#161d28] p-1.5 shadow-2xl shadow-black/50 sm:-right-4">
-            <div className="overflow-hidden rounded-xl bg-[#0e1319] p-3">
-              <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-[#232b36]" />
-              <p className="text-[9px] font-semibold uppercase tracking-widest text-white/40">
+          <div className="absolute -bottom-14 right-0 w-40 rounded-lg border border-[#232b36] bg-[#161d28] p-1.5 shadow-2xl shadow-black/60 sm:-right-4">
+            <div className="overflow-hidden rounded-md bg-[#0e1319] px-3 pb-4 pt-2.5">
+              <div className="mx-auto h-3.5 w-16 rounded-full bg-black" />
+              <div className="mt-2 flex items-center justify-between">
+                <span className="text-[8px] font-semibold text-white/50">9:41</span>
+                <span className="flex items-center gap-1">
+                  <span className="h-1.5 w-3 rounded-[2px] border border-white/40" />
+                  <span className="h-1 w-1 rounded-full bg-white/40" />
+                </span>
+              </div>
+              <p className="mt-3 text-[9px] font-semibold uppercase tracking-widest text-white/40">
                 Today PNL
               </p>
-              <p className="mt-0.5 text-lg font-bold text-brand-2">+$2,410</p>
-              <svg viewBox="0 0 120 40" className="mt-2 h-10 w-full" aria-hidden="true">
+              <p className="mt-0.5 text-xl font-bold text-brand-2">+$2,410</p>
+              <svg viewBox="0 0 120 44" className="mt-2.5 h-12 w-full" aria-hidden="true">
                 <polyline
-                  points="0,32 15,28 30,30 45,22 60,24 75,14 90,16 105,8 120,4"
+                  points="0,36 15,30 30,34 45,24 60,28 75,16 90,20 105,10 120,4"
                   fill="none"
                   stroke="#03c0f3"
                   strokeWidth="2"
@@ -125,10 +132,11 @@ export default function WhatIs() {
                   strokeLinejoin="round"
                 />
               </svg>
-              <div className="mt-2 flex items-center justify-between">
+              <div className="mt-2.5 flex items-center justify-between">
                 <span className="text-[9px] text-white/40">24 Trades</span>
                 <span className="text-[9px] font-bold text-white/60">94.2% Win</span>
               </div>
+              <div className="mx-auto mt-3.5 h-1 w-16 rounded-full bg-white/20" />
             </div>
           </div>
         </div>
