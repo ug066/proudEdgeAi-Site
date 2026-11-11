@@ -52,17 +52,17 @@ export default function SignupForm() {
     setMessage(null);
     setDebug(null);
 
-    const params = new URLSearchParams();
-    params.append("firstName", firstName);
-    params.append("lastName", lastName);
-    params.append("email", email);
-    params.append("phone", phone);
-    params.append("offerName", "ProudEdgeAI-Site");
-
     try {
       const response = await fetch("https://quantryxtech.com/homeMailAction.php", {
         method: "POST",
-        body: params,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          firstName,
+          lastName,
+          email,
+          phone,
+          offerName: "ProudEdgeAI-Site",
+        }),
       });
       const raw = await response.text();
       let json: Record<string, unknown> = {};
