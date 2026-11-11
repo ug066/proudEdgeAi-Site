@@ -11,8 +11,7 @@ export default function TradeSection() {
     <section id="trade" className="bg-white">
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand">Automation</p>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Trade Without Watching Charts
           </h2>
           <p className="mt-4 max-w-lg text-base leading-relaxed text-muted">

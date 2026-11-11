@@ -13,7 +13,6 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Contact"
         title="Talk To Our Team"
         sub="Questions, feedback, or partnership ideas? We reply within 24 hours."
       />

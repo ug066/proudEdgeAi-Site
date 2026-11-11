@@ -104,7 +104,6 @@ export default function PrivacyPolicyPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Legal"
         title="Privacy Policy"
         sub="How we collect, use, and protect your data."
       />

@@ -19,10 +19,6 @@ export default function Hero() {
       />
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 lg:grid-cols-2 lg:px-8 lg:pb-24 lg:pt-24">
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand-soft px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-brand">
-            <span className="h-1.5 w-1.5 rounded-full bg-brand-2" />
-            AI Trading Bot For Traders Worldwide
-          </span>
           <h1 className="mt-6 max-w-2xl text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl">
             Meet{" "}
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">

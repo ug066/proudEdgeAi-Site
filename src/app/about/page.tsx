@@ -15,7 +15,6 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        eyebrow="About"
         title="Meet The Bot Behind Proud Edge AI"
         sub="Transparent, honest, and built for traders at every level."
       />

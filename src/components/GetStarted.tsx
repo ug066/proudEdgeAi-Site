@@ -13,8 +13,7 @@ export default function GetStarted() {
           className="pointer-events-none absolute -bottom-40 -right-24 h-[28rem] w-[28rem] rounded-full border border-white/10"
         />
         <div className="relative">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-2">Get Started</p>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
             Start Trading In Three Minutes
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/70">

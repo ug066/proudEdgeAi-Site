@@ -18,10 +18,7 @@ export default function TrustSignals() {
     <section id="about" className="bg-soft">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand">
-            Why Proud Edge AI
-          </p>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Signals You Can Check, Not Just Trust
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted">

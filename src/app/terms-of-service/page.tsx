@@ -123,7 +123,6 @@ export default function TermsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Legal"
         title="Terms Of Service"
         sub="The rules that keep Proud Edge AI fair and clear for everyone."
       />

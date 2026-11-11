@@ -99,7 +99,6 @@ export default function RiskDisclaimerPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Legal"
         title="Risk Disclaimer"
         sub="Please read this carefully before you trade."
       />

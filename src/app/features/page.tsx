@@ -18,7 +18,6 @@ export default function FeaturesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Features"
         title="Seven Tools. One Trading Bot."
         sub="Everything you need to plan, practice, and trade lives inside Proud Edge AI. Here is what each tool does for you."
       />
