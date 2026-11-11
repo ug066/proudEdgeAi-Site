@@ -11,6 +11,7 @@ export default function SignupForm() {
   const [agreed, setAgreed] = useState(true);
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState<{ text: string; ok: boolean } | null>(null);
+  const [debug, setDebug] = useState<string | null>(null);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -49,6 +50,7 @@ export default function SignupForm() {
 
     setLoading(true);
     setMessage(null);
+    setDebug(null);
 
     const params = new URLSearchParams();
     params.append("firstName", firstName);
@@ -62,18 +64,26 @@ export default function SignupForm() {
         method: "POST",
         body: params,
       });
-      const json = await response.json();
+      const raw = await response.text();
+      let json: Record<string, unknown> = {};
+      try {
+        json = JSON.parse(raw);
+      } catch {
+        json = {};
+      }
       const ok = json.status === "success" || json.success === true;
       setMessage({
         text:
-          json.message ||
+          (typeof json.message === "string" && json.message) ||
           (ok ? "Your account request was sent." : "Something went wrong. Please try again."),
         ok,
       });
+      if (!ok) {
+        setDebug(raw);
+      }
       if (ok) {
-        const redirect =
-          json.redirect || json.redirect_url || json.apiRedirectUrl || json.data?.redirect;
-        if (redirect) {
+        const redirect = json.redirect || json.redirect_url || json.apiRedirectUrl;
+        if (typeof redirect === "string" && redirect) {
           window.location.href = redirect;
         }
       }
@@ -165,6 +175,16 @@ export default function SignupForm() {
         >
           {message.text}
         </p>
+      )}
+      {debug && (
+        <details className="mt-3 rounded-lg bg-soft p-3">
+          <summary className="cursor-pointer text-xs font-semibold text-muted">
+            Show Technical Details
+          </summary>
+          <pre className="mt-2 max-h-40 overflow-auto whitespace-pre-wrap break-all text-[10px] leading-relaxed text-muted">
+            {debug}
+          </pre>
+        </details>
       )}
       <label className="mt-4 flex cursor-pointer items-start gap-2.5 text-xs text-muted">
         <input
