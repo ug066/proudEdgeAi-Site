@@ -13,20 +13,20 @@ export default function SecurityTrust() {
     <section className="bg-white">
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div className="order-last lg:order-first">
-          <div className="relative mx-auto flex h-72 w-72 items-center justify-center lg:h-80 lg:w-80">
+          <div className="relative mx-auto flex h-72 w-72 items-center justify-center overflow-hidden rounded-lg border border-white/10 bg-[#0e1319] shadow-2xl shadow-black/30 lg:h-80 lg:w-80">
             <div
               aria-hidden="true"
-              className="absolute inset-0 rounded-full border border-brand/10"
+              className="absolute inset-0 rounded-full border border-white/10"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-10 rounded-full border border-brand/15"
+              className="absolute inset-10 rounded-full border border-brand-2/20"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-20 rounded-full border border-brand-2/20"
+              className="absolute inset-20 rounded-full border border-brand-2/30"
             />
-            <ShieldCheckIcon className="relative h-20 w-20 text-brand" />
+            <ShieldCheckIcon className="relative h-20 w-20 text-brand-2" />
           </div>
           <p className="mt-6 text-center text-sm font-bold text-ink">Read Only. Always.</p>
         </div>
