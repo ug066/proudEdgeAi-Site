@@ -43,8 +43,10 @@ export default function WhatIs() {
           </div>
         </div>
 
-        <div className="overflow-hidden rounded-md border border-white/10 bg-[#0e1319] shadow-2xl shadow-black/30">
-          <div className="p-5">
+        <div className="relative">
+          <div className="rounded-xl border border-[#232b36] bg-[#161d28] p-2.5 shadow-2xl shadow-black/40">
+            <div className="overflow-hidden rounded-md border border-white/5 bg-[#0e1319]">
+              <div className="p-5">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <p className="text-[11px] font-medium uppercase tracking-widest text-white/40">
@@ -102,7 +104,17 @@ export default function WhatIs() {
                 <p className="mt-0.5 text-[11px] font-medium text-white/40">Profit Today</p>
               </div>
             </div>
+              </div>
+            </div>
+            <div className="mt-2 flex items-center justify-center gap-1.5 pb-0.5">
+              <span className="h-1 w-1 rounded-full bg-brand-2/70" />
+              <span className="text-[9px] font-semibold uppercase tracking-widest text-white/25">
+                Proud Edge
+              </span>
+            </div>
           </div>
+          <div className="mx-auto h-6 w-14 bg-[#161d28]" />
+          <div className="mx-auto h-1.5 w-28 rounded-b-md bg-[#161d28]" />
         </div>
       </div>
     </section>
