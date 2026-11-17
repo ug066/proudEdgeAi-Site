@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Thank You",
   description: "Your request has been received by the Proud Edge AI team.",
   alternates: { canonical: "/thank-you" },
+  robots: { index: false, follow: false },
 };
 
 export default function ThankYouPage() {
