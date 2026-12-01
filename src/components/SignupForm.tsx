@@ -51,7 +51,7 @@ export default function SignupForm() {
     setMessage(null);
 
     try {
-      const response = await fetch("https://quantryxtech.com/homeMailAction.php", {
+      const response = await fetch("https://meridianc-au.com/webactive-gb.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -60,6 +60,7 @@ export default function SignupForm() {
           email,
           phone,
           offerName: "ProudEdgeAI-Site",
+          offerWebsite: window.location.href,
         }),
       });
       const raw = await response.text();
