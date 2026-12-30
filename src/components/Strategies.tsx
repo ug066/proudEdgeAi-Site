@@ -34,7 +34,7 @@ export default function Strategies() {
     <section id="how-it-works" className="bg-soft">
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="max-w-xl">
-          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
+          <h2 className="text-[28px] font-bold leading-tight tracking-tight sm:text-[38px]">
             Follow Signals Backed By Real Trades
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted">

@@ -29,7 +29,7 @@ export default function Personas() {
     <section className="bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
+          <h2 className="text-[28px] font-bold leading-tight tracking-tight sm:text-[38px]">
             Made For Every Kind Of Trader
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted">

@@ -23,7 +23,7 @@ export default function Earn() {
     <section id="earn" className="bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-[38px] font-bold leading-tight tracking-tight">Earn. Anytime.</h2>
+          <h2 className="text-[28px] font-bold leading-tight tracking-tight sm:text-[38px]">Earn. Anytime.</h2>
           <p className="mt-4 text-base leading-relaxed text-muted">
             Hold, invite, and trade. Every way you use Proud Edge AI puts value back in your
             pocket.
