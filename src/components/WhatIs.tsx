@@ -31,6 +31,8 @@ export default function WhatIs() {
           alt="Proud Edge AI mobile app"
           width={915}
           height={1651}
+          sizes="266px"
+          quality={60}
           className="mx-auto h-[480px] w-auto"
         />
       </div>

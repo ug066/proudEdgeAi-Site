@@ -4,6 +4,12 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: {
+    inlineCss: true,
+  },
+  images: {
+    qualities: [60, 75],
+  },
   turbopack: {
     rules: {
       "*.css": {

@@ -9,7 +9,9 @@ export default function Logo({ variant = "light" }: { variant?: "light" | "dark"
         alt="Proud Edge AI"
         width={351}
         height={79}
-        priority
+        sizes="(max-width: 639px) 180px, 178px"
+        quality={60}
+        preload={variant === "light"}
         className={`w-auto ${
           variant === "dark"
             ? "h-11 rounded-lg bg-white px-2.5 py-1.5 sm:h-10"
