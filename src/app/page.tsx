@@ -28,7 +28,7 @@ export default function Home() {
       <section className="bg-white">
         <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="text-[38px] font-bold leading-tight tracking-tight">
               Seven Tools. One Trading Bot.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">

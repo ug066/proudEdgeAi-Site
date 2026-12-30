@@ -27,7 +27,7 @@ export default function Reviews() {
     <section className="bg-soft">
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
             What Traders Say?
           </h2>
         </div>

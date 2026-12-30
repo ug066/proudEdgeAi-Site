@@ -30,7 +30,7 @@ export default function Faqs() {
     <section className="bg-white">
       <div className="mx-auto max-w-3xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
             Frequently Asked Questions
           </h2>
           <p className="mt-4 text-base text-muted">

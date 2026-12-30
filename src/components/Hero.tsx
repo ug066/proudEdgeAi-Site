@@ -15,7 +15,7 @@ export default function Hero() {
       </div>
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-5 pb-20 pt-16 lg:grid-cols-2 lg:px-8 lg:pb-24 lg:pt-24">
         <div className="min-w-0">
-          <h1 className="mt-6 max-w-2xl text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl">
+          <h1 className="mt-6 max-w-2xl text-balance text-[45px] font-bold leading-[1.15] tracking-tight">
             Meet{" "}
             <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">
               Proud Edge AI

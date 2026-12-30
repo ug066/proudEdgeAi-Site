@@ -31,7 +31,7 @@ export default function SecurityTrust() {
           <p className="mt-6 text-center text-sm font-bold text-ink">Read Only. Always.</p>
         </div>
         <div>
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
             Security &amp; Trust
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted">

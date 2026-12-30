@@ -5,7 +5,7 @@ export default function LiveMarket() {
     <section className="bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div>
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
             Live Market Data
           </h2>
           <p className="mt-3 text-base text-muted">

@@ -5,7 +5,7 @@ export default function WhatIs() {
     <section className="bg-soft">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div>
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+          <h2 className="text-[38px] font-bold leading-tight tracking-tight">
             What Is Proud Edge AI?
           </h2>
           <p className="mt-6 text-base leading-relaxed text-muted">
