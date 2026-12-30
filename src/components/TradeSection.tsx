@@ -53,7 +53,7 @@ export default function TradeSection() {
           </div>
           <div className="mt-4 flex items-center justify-between rounded-lg bg-soft px-4 py-3">
             <span className="text-sm font-semibold">0.42 BTC</span>
-            <span className="text-xs font-bold text-brand-2">MAX</span>
+            <span className="text-xs font-bold text-brand">MAX</span>
           </div>
           <button
             type="button"

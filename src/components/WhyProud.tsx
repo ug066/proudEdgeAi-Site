@@ -42,7 +42,7 @@ export default function WhyProud() {
           {reasons.map((reason) => (
             <div key={reason.number} className="border-t border-line pt-7">
               <div className="flex items-baseline gap-4">
-                <span className="text-sm font-bold text-brand-2">{reason.number}</span>
+                <span className="text-sm font-bold text-brand">{reason.number}</span>
                 <h3 className="text-lg font-bold">{reason.title}</h3>
               </div>
               <p className="mt-2.5 text-sm leading-relaxed text-muted">{reason.text}</p>
@@ -53,7 +53,7 @@ export default function WhyProud() {
         <div className="mt-14 text-center">
           <Link
             href="/features"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-brand-2 hover:text-brand"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:underline"
           >
             Explore All Features
             <ArrowRightIcon className="h-4 w-4" />

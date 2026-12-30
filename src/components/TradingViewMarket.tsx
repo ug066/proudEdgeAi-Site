@@ -90,7 +90,7 @@ function Sparkline({ values, up }: { values: number[]; up: boolean }) {
       <polyline
         points={points}
         fill="none"
-        stroke={up ? "#0e9f6e" : "#e5484d"}
+        stroke={up ? "#047857" : "#b42318"}
         strokeWidth="1.75"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -187,7 +187,7 @@ function MobileMarket() {
                       </p>
                       <p
                         className={`text-xs font-semibold tabular-nums ${
-                          up ? "text-[#0e9f6e]" : "text-[#e5484d]"
+                          up ? "text-[#047857]" : "text-[#b42318]"
                         }`}
                       >
                         {change === null || change === undefined

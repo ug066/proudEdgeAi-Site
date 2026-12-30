@@ -33,7 +33,7 @@ export default function Footer() {
         </div>
         {columns.map((column) => (
           <div key={column.title}>
-            <p className="text-xs font-bold uppercase tracking-widest text-white/40">
+            <p className="text-xs font-bold uppercase tracking-widest text-white/60">
               {column.title}
             </p>
             <ul className="mt-4 space-y-3">
