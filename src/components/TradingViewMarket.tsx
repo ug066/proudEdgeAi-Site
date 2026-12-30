@@ -106,10 +106,10 @@ function MobileMarket() {
   const loadedRef = useRef(false);
 
   useEffect(() => {
-    if (!window.matchMedia(MOBILE_QUERY).matches) return;
-
-    let active = true;
+    const query = window.matchMedia(MOBILE_QUERY);
+    let active = false;
     let controller: AbortController | null = null;
+    let interval: number | undefined;
 
     async function load() {
       controller?.abort();
@@ -131,13 +131,31 @@ function MobileMarket() {
       }
     }
 
-    load();
-    const interval = window.setInterval(load, 60000);
+    function start() {
+      if (active || !query.matches) return;
+      active = true;
+      load();
+      interval = window.setInterval(load, 60000);
+    }
+
+    function stop() {
+      active = false;
+      if (interval !== undefined) window.clearInterval(interval);
+      interval = undefined;
+      controller?.abort();
+    }
+
+    function handleChange() {
+      if (query.matches) start();
+      else stop();
+    }
+
+    start();
+    query.addEventListener("change", handleChange);
 
     return () => {
-      active = false;
-      window.clearInterval(interval);
-      controller?.abort();
+      query.removeEventListener("change", handleChange);
+      stop();
     };
   }, []);
 
@@ -216,21 +234,33 @@ function MobileMarket() {
 
 export default function TradingViewMarket() {
   const containerRef = useRef<HTMLDivElement>(null);
+  const loadedRef = useRef(false);
 
   useEffect(() => {
-    if (!window.matchMedia(DESKTOP_QUERY).matches) return;
-    if (!containerRef.current || containerRef.current.childElementCount > 1) return;
-    const script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src = "https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js";
-    script.async = true;
-    script.innerHTML = JSON.stringify(widgetConfig);
-    containerRef.current.appendChild(script);
+    const query = window.matchMedia(DESKTOP_QUERY);
+
+    function ensureWidget() {
+      if (!query.matches || loadedRef.current) return;
+      const container = containerRef.current;
+      if (!container) return;
+      loadedRef.current = true;
+      const script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src = "https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js";
+      script.async = true;
+      script.innerHTML = JSON.stringify(widgetConfig);
+      container.appendChild(script);
+    }
+
+    ensureWidget();
+    query.addEventListener("change", ensureWidget);
+
+    return () => query.removeEventListener("change", ensureWidget);
   }, []);
 
   return (
     <div>
-      <div ref={containerRef} className="tradingview-widget-container hidden md:block">
+      <div ref={containerRef} className="tradingview-widget-container hidden w-full md:block">
         <div className="tradingview-widget-container__widget" />
       </div>
       <MobileMarket />
