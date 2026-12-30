@@ -5,7 +5,7 @@ const points = ["Join rooms that match your style", "Ask questions and get real 
 export default function Community() {
   return (
     <section id="community" className="bg-soft">
-      <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div>
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Built For The Community

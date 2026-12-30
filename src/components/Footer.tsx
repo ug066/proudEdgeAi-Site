@@ -24,7 +24,7 @@ const columns = [
 export default function Footer() {
   return (
     <footer className="bg-ink">
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-14 md:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-5 py-14 md:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
         <div>
           <Logo variant="dark" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">

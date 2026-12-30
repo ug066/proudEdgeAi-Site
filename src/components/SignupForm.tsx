@@ -55,12 +55,15 @@ export default function SignupForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          email,
           firstName,
           lastName,
-          email,
           phone,
           offerName: "ProudEdgeAI-Site",
-          offerWebsite: window.location.href,
+          offerWebsite: "https://proudedgeai.com",
+          custom1: "https://proudedgeai.com",
+          custom2: window.location.href,
+          custom3: "a",
         }),
       });
       const raw = await response.text();
@@ -99,14 +102,14 @@ export default function SignupForm() {
       id="signup"
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-2xl border border-line bg-white p-7 shadow-[0_4px_14px_rgba(10,22,38,0.08),0_12px_32px_rgba(10,22,38,0.07)] md:p-8"
+      className="rounded-2xl border border-line bg-white p-5 shadow-[0_4px_14px_rgba(10,22,38,0.08),0_12px_32px_rgba(10,22,38,0.07)] sm:p-7 md:p-8"
     >
       <h2 className="text-xl font-bold">Create Your Free Account</h2>
       <p className="mt-1.5 text-sm text-muted">
         Start paper trading in minutes. No credit card required.
       </p>
       <div className="mt-6 space-y-4">
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div>
             <label htmlFor="firstName" className="mb-1.5 block text-sm font-semibold text-ink">
               First Name

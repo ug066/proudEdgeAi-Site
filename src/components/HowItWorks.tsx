@@ -34,7 +34,7 @@ export default function HowItWorks() {
             aria-hidden="true"
             className="absolute left-0 right-0 top-7 hidden border-t border-line lg:block"
           />
-          <div className="grid gap-12 lg:grid-cols-3 lg:gap-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-3 lg:gap-8">
             {steps.map((step) => (
               <div key={step.number} className="relative">
                 <span className="relative flex h-14 w-14 items-center justify-center rounded-full border border-line bg-white text-lg font-extrabold text-brand">

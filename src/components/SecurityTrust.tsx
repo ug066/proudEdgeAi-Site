@@ -11,7 +11,7 @@ const points = [
 export default function SecurityTrust() {
   return (
     <section className="bg-white">
-      <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div className="order-last lg:order-first">
           <div className="relative mx-auto flex h-72 w-72 items-center justify-center overflow-hidden rounded-lg border border-white/10 bg-[#0e1319] shadow-2xl shadow-black/30 lg:h-80 lg:w-80">
             <div

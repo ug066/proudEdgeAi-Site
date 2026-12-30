@@ -48,7 +48,7 @@ const features = [
 
 export default function Features() {
   return (
-    <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
       {features.map((feature) => (
         <div key={feature.title} className="border-t border-line pt-6">
           <feature.icon className="h-6 w-6 text-brand-2" />

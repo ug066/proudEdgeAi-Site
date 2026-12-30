@@ -9,7 +9,7 @@ const points = [
 export default function TradeSection() {
   return (
     <section id="trade" className="bg-white">
-      <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
         <div>
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Trade Without Watching Charts

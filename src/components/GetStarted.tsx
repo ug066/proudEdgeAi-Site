@@ -21,12 +21,14 @@ export default function GetStarted() {
             upgrade when you feel ready. No credit card required.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-            <Link
-              href="#signup"
+            <a
+              href="https://vectorai360.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-full bg-gradient-to-r from-brand to-brand-2 px-8 py-3.5 text-sm font-semibold text-white hover:opacity-90"
             >
               Create Free Account
-            </Link>
+            </a>
             <Link
               href="/contact"
               className="rounded-full border border-white/25 px-8 py-3.5 text-sm font-semibold text-white hover:bg-white/10"

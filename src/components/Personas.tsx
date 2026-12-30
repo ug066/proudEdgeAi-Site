@@ -37,7 +37,7 @@ export default function Personas() {
             so you never feel out of place.
           </p>
         </div>
-        <div className="mt-14 grid gap-12 md:grid-cols-3">
+        <div className="mt-14 grid grid-cols-1 gap-12 md:grid-cols-3">
           {personas.map((persona) => (
             <div key={persona.number} className="border-t border-line pt-8">
               <div className="flex items-center justify-between">

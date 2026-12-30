@@ -10,7 +10,11 @@ export default function Logo({ variant = "light" }: { variant?: "light" | "dark"
         width={351}
         height={79}
         priority
-        className={`h-10 w-auto ${variant === "dark" ? "rounded-lg bg-white px-2.5 py-1.5" : ""}`}
+        className={`w-auto ${
+          variant === "dark"
+            ? "h-11 rounded-lg bg-white px-2.5 py-1.5 sm:h-10"
+            : "h-8 sm:h-10"
+        }`}
       />
     </Link>
   );

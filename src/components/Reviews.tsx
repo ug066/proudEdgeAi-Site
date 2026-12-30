@@ -46,7 +46,7 @@ export default function Reviews() {
           <p className="mt-1 text-sm text-muted">{featured.role}</p>
         </div>
 
-        <div className="mt-16 grid gap-12 md:grid-cols-2">
+        <div className="mt-16 grid grid-cols-1 gap-12 md:grid-cols-2">
           {others.map((review) => (
             <div key={review.name} className="border-t border-line pt-8">
               <div className="flex gap-1 text-amber-400">

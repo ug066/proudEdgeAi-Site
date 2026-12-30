@@ -38,7 +38,7 @@ export default function WhyProud() {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-x-12 gap-y-12 sm:grid-cols-2">
+        <div className="mt-16 grid grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-2">
           {reasons.map((reason) => (
             <div key={reason.number} className="border-t border-line pt-7">
               <div className="flex items-baseline gap-4">

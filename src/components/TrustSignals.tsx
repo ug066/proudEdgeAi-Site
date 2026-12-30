@@ -16,8 +16,8 @@ const audit = [
 export default function TrustSignals() {
   return (
     <section id="about" className="bg-soft">
-      <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
-        <div>
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div className="min-w-0">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Signals You Can Check, Not Just Trust
           </h2>
@@ -39,7 +39,7 @@ export default function TrustSignals() {
           </p>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <div className="flex items-center justify-between border-b border-line pb-5">
             <p className="text-base font-bold">What You Can Always Check</p>
             <span className="flex items-center gap-2 rounded-full bg-brand-soft px-3.5 py-1.5 text-xs font-bold text-brand">
@@ -60,7 +60,7 @@ export default function TrustSignals() {
               type="email"
               required
               placeholder="Enter Your Email Address"
-              className="min-w-0 flex-1 bg-transparent text-sm text-ink outline-none"
+              className="w-0 min-w-0 flex-1 bg-transparent text-sm text-ink outline-none"
             />
             <button
               type="submit"

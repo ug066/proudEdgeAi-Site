@@ -200,7 +200,7 @@ export default function PhoneInput() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`https://flagcdn.com/w40/${selected.code.toLowerCase()}.png`}
+            src={`/flags/${selected.code.toLowerCase()}.svg`}
             alt={selected.name}
             width={40}
             height={30}
@@ -224,7 +224,7 @@ export default function PhoneInput() {
           autoComplete="tel"
           value={number}
           onChange={(event) => setNumber(event.target.value)}
-          className="min-w-0 flex-1 bg-transparent px-4 py-3 text-[15px] text-ink outline-none"
+          className="w-0 min-w-0 flex-1 bg-transparent px-3 py-3 text-[15px] text-ink outline-none sm:px-4"
         />
         <input
           id="phone"
@@ -261,7 +261,7 @@ export default function PhoneInput() {
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={`https://flagcdn.com/w40/${country.code.toLowerCase()}.png`}
+                    src={`/flags/${country.code.toLowerCase()}.svg`}
                     alt={country.name}
                     width={40}
                     height={30}
